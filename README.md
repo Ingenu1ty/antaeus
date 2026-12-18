@@ -7,6 +7,12 @@ Visual editor whose key feature is that **code is the source of truth**, allowin
 
 ![s1](screenshots/Antss1.jpg)
 
+![s2](screenshots/Antss2.jpg)
+
+![s3](screenshots/Antss3.jpg)
+
+## Vids:
+
 https://github.com/Ingenu1ty/antaeus/raw/refs/heads/main/screenshots/demo_p1.mp4
 
 https://github.com/Ingenu1ty/antaeus/raw/refs/heads/main/screenshots/demo_p2.mp4
